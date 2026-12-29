@@ -1,87 +1,64 @@
-# Business Memo: BigBasket Cancellation Analysis
+# \# Business Memo: BigBasket Cancellation Analysis
 
-**To:** Sridevi Gadde  
-**From:** Data Analyst – Capstone Project  
-**Subject:** Investigation of Order Cancellation Increase in Telangana and Andhra Pradesh  
-**Period analysed:** August–November 2026
+# 
 
-## 1. Executive Summary
+# \*\*To:\*\* Sridevi Gadde, Head of Operations  
 
-The analysis of BigBasket's synthetic order data shows a substantial increase in cancellations between August–September and October–November 2026.
+# \*\*From:\*\* Data Analyst, Capstone Project  
 
-The cancellation rate increased from **5.86% to 13.64%**, a rise of **7.78 percentage points**.
+# \*\*Subject:\*\* Cancellation Increase Investigation  
 
-The analysis identifies specific stores and customer sign-up groups that deserve further investigation. However, the available data does not establish the actual causes of cancellations or prove individual employee responsibility.
+# \*\*Period:\*\* August–November 2026
 
-## 2. Key Findings
+# 
 
-### Overall cancellation trend
+# \## Decision
 
-| Metric | Aug–Sep | Oct–Nov |
-|---|---:|---:|
-| Total orders | 700 | 887 |
-| Cancelled orders | 41 | 121 |
-| Cancellation rate | 5.86% | 13.64% |
-| Cancelled order value | ₹34,250 | ₹99,236 |
+# 
 
-The increase in cancellations requires further operational investigation.
+# Prioritise an evidence-based operational review of Vijayawada Central and the Dark Store website-signup order group before assigning responsibility or changing store operations.
 
-### Sign-up channel analysis
+# 
 
-The website sign-up group recorded the highest Period 2 cancellation rate:
+# \## What data supports
 
-- Website: 86 cancellations out of 275 orders (31.27%).
-- App: 28 out of 452 (6.19%).
-- Referral: 7 out of 128 (5.47%).
-- Unregistered: 0 out of 32 (0%).
+# 
 
-These figures refer to customer sign-up channels, not necessarily the channels used to place individual orders.
+# The cancellation rate increased from \*\*5.9% in P1 to 13.6% in P2\*\*, a rise of \*\*7.7 percentage points\*\*. The increase is concentrated in specific groups rather than being uniform across all orders.
 
-### Store-level findings
+# 
 
-Four reliable stores had Period 2 cancellation rates above the cluster rate of 13.64%:
+# In P2, Vijayawada Central recorded a 28.0% cancellation rate across 125 orders. The Dark Store website-signup group recorded 80 cancellations among 168 orders, with INR 67,504 in cancelled order value. These are patterns requiring investigation, not proof of cause.
 
-| Store | Cancellation rate |
-|---|---:|
-| Vijayawada Central | 28.00% |
-| Visakhapatnam MVP Colony | 19.13% |
-| Gachibowli Hub | 17.89% |
-| Banjara Hills Hub | 15.71% |
+# 
 
-Vijayawada Central has the highest rate among these reliable stores and should be prioritised for investigation.
+# \## What it cannot tell
 
-### Dark Store and website sign-up group
+# 
 
-The Dark Store + Website sign-up group recorded:
+# The dataset cannot establish why customers cancelled or whether dispatch delays, inventory problems, or staffing issues caused the increase.
 
-- 168 orders.
-- 80 cancellations.
-- ₹67,504 in cancelled order value.
+# 
 
-This represents approximately 68.02% of the total Period 2 cancelled order value of ₹99,236.
+# It cannot establish individual manager or employee responsibility. It also does not prove that cancelled order value represents actual financial loss.
 
-This is an observed association, not proof that the store type or sign-up channel caused the cancellations.
+# 
 
-## 3. Recommendations
+# \## Trust and review
 
-1. **Investigate Vijayawada Central:** Review dispatch records, staffing, order handling, inventory availability and cancellation logs.
-2. **Investigate Dark Store website sign-ups:** Examine the 80 cancelled orders to identify common patterns and operational issues.
-3. **Review cancellation reasons:** Collect structured cancellation reasons from customers and operational teams.
-4. **Monitor store performance:** Track cancellation rates regularly, using the minimum 20-order threshold for store comparisons.
-5. **Improve data collection:** Record timestamps, delivery delays, cancellation reasons and order-handling events to support root-cause analysis.
+# 
 
-## 4. Limitations
+# The assistant may report verified figures from the fact register, explain calculations, identify limitations, and flag questions requiring human review.
 
-- The dataset covers August–November 2026 only.
-- December and full-year cancellation rates cannot be calculated.
-- No Bengaluru comparison data is available.
-- The available data does not establish why customers cancelled orders.
-- The analysis cannot establish whether a particular manager or employee caused the increase.
+# 
 
-## 5. Conclusion
+# It must not invent figures, infer causes, forecast unsupported outcomes, or blame individuals. A human operations reviewer should verify the underlying SQL evidence and operational records before action is taken.
 
-The cancellation rate increased significantly in October–November 2026. Vijayawada Central and the Dark Store + Website sign-up group are important areas for further investigation.
+# 
 
-Management should use these findings to guide evidence collection and operational reviews rather than assigning blame without supporting evidence.
+# \## Next check
 
-The next step should be a focused investigation of cancellation reasons and order-level operational records.
+# 
+
+# Before making a decision about Vijayawada Central or its manager, compare its order-level cancellation records with dispatch timestamps, inventory availability, recorded cancellation reasons, and staffing records for P1 and P2.
+
